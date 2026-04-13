@@ -1,0 +1,17 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+<div class="text-center"  >
+    <h1 class="display-4" >
+        Welcome
+    </h1>
+    <p @* class="btn btn-primary" *@>
+        @* @Html.ActionLink("Register", "Register", "Account") *@
+        <a asp-controller="Account" asp-action="Register" class="btn btn-primary">Register</a>
+    </p>
+    <p @* class="btn btn-primary" *@>
+        @* @Html.ActionLink("Login", "Login", "Account") *@
+        <a asp-controller="Account" asp-action="Login" class="btn btn-primary">Login</a>
+    </p>
+
+</div>
